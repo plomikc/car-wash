@@ -64,30 +64,39 @@
     <!-- Select wash packages -->
 
     <fieldset id="packages" class="select">
-      <legend>Selecciona el tipo de lavado</legend>
+      <legend>Elige tu paquete</legend>
       <div class="container" id="wash">
-        <input type="radio" id="myCheckbox5" name="wash_packages" value="Tunnel wash" required>
+        <input type="radio" id="myCheckbox5" name="wash_packages" value="Paquete Básico">
         <label for="myCheckbox5">
-          <img src="https://cdn-icons-png.flaticon.com/512/1743/1743703.png" alt="Lavado en túnel">
-          <h3>Lavado en túnel</h3>
+          <svg class="package-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 3.5C12 3.5 6.5 9.5 6.5 14a5.5 5.5 0 1 0 11 0c0-4.5-5.5-10.5-5.5-10.5Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <h3>Paquete Básico</h3>
         </label>
-        <input type="radio" id="myCheckbox6" name="wash_packages" value="Self wash">
+        <input type="radio" id="myCheckbox6" name="wash_packages" value="Paquete Ecológico">
         <label for="myCheckbox6">
-          <img src="https://cdn-icons-png.flaticon.com/512/5102/5102957.png" alt="Lavado autoservicio">
-          <h3>Lavado autoservicio</h3>
+          <svg class="package-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20 4c-7.5.5-12 4.5-13.5 10-.3 1.2-.5 2.6-.5 4 2 0 4-.4 5.8-1.3C16.5 14.3 19 10 20 4Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M6 18c1.5-3 4-5.5 8-7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <h3>Paquete Ecológico</h3>
         </label>
 
-        <input type="radio" id="myCheckbox7" name="wash_packages" value="Chemical wash">
+        <input type="radio" id="myCheckbox7" name="wash_packages" value="Paquete Plus">
         <label for="myCheckbox7">
-          <img src="https://cdn-icons-png.flaticon.com/512/2946/2946633.png" alt="Lavado con productos químicos">
-          <h3>Lavado con productos químicos</h3>
+          <svg class="package-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 3.5l2.2 4.8 5.3.7-3.9 3.7 1 5.3L12 15.4 7.4 18l1-5.3-3.9-3.7 5.3-.7L12 3.5Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <h3>Paquete Plus</h3>
         </label>
 
-        <input type="radio" id="myCheckbox8" name="wash_packages" value="Hand wash">
-        <label for="myCheckbox8">
-          <img src="https://cdn-icons-png.flaticon.com/512/2052/2052391.png" alt="Lavado a mano">
-          <h3>Lavado a mano</h3>
-        </label>
+        <a id="wash-more-link" class="wash-more-link" href="https://www.facebook.com/profile.php?id=61592870588810" target="_blank" rel="noopener noreferrer">
+          <svg class="package-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M13.5 8.5h-1.2c-1 0-1.6.5-1.6 1.6V11H9.5v2h1.2v4h2.1v-4h1.5l.3-2h-1.8v-.7c0-.5.2-.8.8-.8h1.1v-2Z" fill="currentColor"/>
+          </svg>
+          <h3>Ver más <span aria-hidden="true">↗</span></h3>
+        </a>
       </div>
     </fieldset>
     <!-- customer data-->
@@ -129,11 +138,7 @@
         <textarea name="message" id="textarea" maxlength="1000"></textarea>
       </div>
     </fieldset>
-    <input class="honeypot" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button type="submit" data-liquid-button>Reservar cita</button>
-    <p id="form-status" role="status" aria-live="polite">
-      La solicitud quedará pendiente hasta que el dueño confirme disponibilidad.
-    </p>
+    <button type="submit" data-liquid-button>Enviar al WhatsApp</button>
   </form>
 </main>
 <nav class="social-links" aria-label="Redes sociales">
@@ -166,6 +171,7 @@
   <p>© 2026 ANDREW'S CAR WASH. Todos los derechos reservados.</p>
   <a href="/admin" rel="nofollow">Acceso del propietario</a>
 </footer>
+    <script src="./site-config.js"></script>
     <script src="./liquid-button.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.7.0/d3.min.js"></script>
     <script type="module" src="./wave-grid.js"></script>
